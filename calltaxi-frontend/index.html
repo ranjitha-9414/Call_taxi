@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Call Taxi Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Call Taxi Booking System</h2>
+
+<form id="bookingForm">
+
+    <label>Customer ID:</label>
+    <input type="number" id="customerId" required><br>
+
+    <label>Pickup Point:</label>
+    <select id="from" required>
+        <option value="">Select</option>
+        <option>A</option>
+        <option>B</option>
+        <option>C</option>
+        <option>D</option>
+        <option>E</option>
+        <option>F</option>
+    </select>
+    <br><br>
+
+    <label>Drop Point:</label>
+    <select id="to" required>
+        <option value="">Select</option>
+        <option>A</option>
+        <option>B</option>
+        <option>C</option>
+        <option>D</option>
+        <option>E</option>
+        <option>F</option>
+    </select>
+    <br><br>
+
+    <label>Pickup Time:</label>
+    <input type="number" id="pickupTime" required><br><br>
+
+    <button type="submit">Book Taxi</button>
+</form>
+<br>
+<button id="viewTaxisBtn">View All Taxis</button>
+
+<h3>Taxi Summary:</h3>
+<div id="taxiSummary"></div>
+
+<h3>Result:</h3>
+<pre id="result"></pre>
+<div id="loader" style="display:none;">
+    <div class="spinner"></div>
+    <p>Loading...</p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
